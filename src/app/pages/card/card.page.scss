@@ -1,0 +1,13 @@
+.foto-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.foto-container ion-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* deixa redonda */
+  object-fit: cover;  /* ajusta a imagem dentro do círculo */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}

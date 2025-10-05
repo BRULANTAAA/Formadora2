@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>API - Gato Aleatório</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-button expand="block" (click)="buscarGato()">
+    Mostrar Gato Aleatório 🐱
+  </ion-button>
+
+  <div *ngIf="catUrl">
+    <h3>Seu gato aleatório:</h3>
+    <ion-img [src]="catUrl"></ion-img>
+  </div>
+
+  <ion-button expand="block" [routerLink]="['/card']">
+    Ir para Card
+  </ion-button>
+  <ion-button expand="block" [routerLink]="['/apresentacao']">
+    Voltar para Apresentação
+  </ion-button>
+</ion-content>
